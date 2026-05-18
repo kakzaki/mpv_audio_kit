@@ -45,3 +45,8 @@ analysis_options.yaml
 /ios/Frameworks/libmpv.xcframework/
 /ios/Frameworks/libmpv_xcframework.zip
 /android/src/main/jniLibs/
+
+# Tapi jniLibs-local harus di-commit
+!/android/src/main/jniLibs-local/
+!/android/src/main/jniLibs-local/**/
+!/android/src/main/jniLibs-local/**/*.so
